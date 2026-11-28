@@ -345,11 +345,11 @@
             </div>
           </article>
 
-          <article class="project panel reveal" data-cat="web" data-skills="nextjs react typescript tailwind appsscript">
+          <article class="project panel reveal" data-cat="web ai" data-skills="nextjs react typescript tailwind appsscript python claude">
             <div class="project__top"><span class="project__year">2026</span></div>
             <h3>Titik Asal Kopi</h3>
-            <p>E-commerce site for a coffee brand: catalog with variants, cart, WhatsApp checkout and order tracking backed by Google Sheets through a privacy-first Apps Script API (field allow-list, enumeration-safe responses, formula-injection guard). Shipped with a BRD, architecture doc and QA plan.</p>
-            <ul class="stack"><li>Next.js 16</li><li>TypeScript</li><li>Tailwind v4</li><li>Apps Script</li></ul>
+            <p>E-commerce site for a coffee brand: catalog with variants, cart, WhatsApp checkout and order tracking backed by Google Sheets through a privacy-first Apps Script API (field allow-list, enumeration-safe responses, formula-injection guard). Shipped with a BRD, architecture doc and QA plan. Now also a Telegram bot that answers product questions grounded in Vertex AI Search and takes orders end to end (JNE shipping rate, fixed-amount QRIS, payment proof confirmed by an admin, tracking number back to the buyer), plus a pipeline that renders Instagram Reels.</p>
+            <ul class="stack"><li>Next.js 16</li><li>TypeScript</li><li>Tailwind v4</li><li>Apps Script</li><li>Python</li><li>Telegram Bot API</li><li>Vertex AI Search</li></ul>
             <div class="project__links">
               <a href="https://github.com/yuzansama/titikasalkopi" target="_blank" rel="noopener">Source ↗</a>
             </div>
@@ -362,6 +362,21 @@
             <ul class="stack"><li>HTML/CSS/JS</li><li>CSV data</li><li>PHP</li></ul>
             <div class="project__links">
               <a href="https://lokaglobalpacific.com" target="_blank" rel="noopener">lokaglobalpacific.com ↗</a>
+            </div>
+          </article>
+
+          <article class="project project--wide panel reveal" data-cat="web" data-skills="nextjs react typescript tailwind supabase testing">
+            <div class="project__top"><span class="pill pill--now">New</span><span class="project__year">Nov 2026</span></div>
+            <h3>RuteSales <span class="at">· sales force automation for FMCG distributors</span></h3>
+            <p>A mobile-first web app for three roles. Salespeople follow today's route in a suggested visit order with road distances and a map, check in with a geo-tag, take a store photo and an order, and check out; they can also register a new store on site with GPS and a photo for admin review. Supervisors watch compliance, strike rate and sales by period with a daily trend and CSV export. Admins manage outlets, visit schedules, products, prices, promos and users. Order totals are recomputed on the server and row-level security guards every table. Each company gets its own Supabase project: session cookies are named per company, tokens are only accepted from the issuing Auth, and a script attacks the isolation with cross-company logins, token replay and swapped cookies. It installs as a PWA, and a field mode keeps visits going offline, then syncs and flags conflicts for review.</p>
+            <ul class="metrics">
+              <li><b>1 database</b> per company</li>
+              <li><b>Offline</b> field mode + sync</li>
+              <li><b>3 roles</b> under RLS</li>
+            </ul>
+            <ul class="stack"><li>Next.js 16</li><li>TypeScript</li><li>Supabase (Postgres, Auth, RLS)</li><li>Tailwind 4</li><li>Zod</li><li>Leaflet + OSRM</li><li>PWA</li><li>Vercel</li></ul>
+            <div class="project__links">
+              <a href="https://github.com/yuzansama/loka-sfa" target="_blank" rel="noopener">Source ↗</a>
             </div>
           </article>
 
@@ -384,7 +399,7 @@
           <article class="project project--feature panel reveal" data-cat="ai" data-skills="python claude testing">
             <div class="project__top"><span class="pill pill--now">AI agent · live</span><span class="project__year">2026</span></div>
             <h3>AI Dari Nol <span class="at">· YouTube channels run by an agent</span></h3>
-            <p>An experiment in letting an AI agent grow a YouTube channel from zero. Each episode is a JSON file; Python renders it into a video with narration, captions and a thumbnail, and uploads it privately with a scheduled publish time through the YouTube Data API. A daily agent syncs every video's status, snapshots analytics, fills open slots from the queue within the upload quota, and writes a report that flags weak hooks and a thin queue; new episodes are written from those reports. Alongside it: animated science-explainer Shorts drawn entirely in code, with narration, an original score and burned-in captions. Now growing to a second channel of vertical clips cut from Creative Commons sources (GPU Whisper word timestamps, licence check on fetch), with a multi-channel uploader that keeps one OAuth token per channel in SQLite and refuses to upload unless the token's channel ID matches.</p>
+            <p>An experiment in letting an AI agent grow a YouTube channel from zero. Each episode is a JSON file; Python renders it into a video with narration, captions and a thumbnail, and uploads it privately with a scheduled publish time through the YouTube Data API. A daily agent syncs every video's status, snapshots analytics, fills open slots from the queue within the upload quota, and writes a report that flags weak hooks and a thin queue; new episodes are written from those reports. Alongside it: animated science-explainer Shorts drawn entirely in code, with narration, an original score and burned-in captions. Now growing to a second channel of vertical clips cut from Creative Commons sources (GPU Whisper word timestamps, licence check on fetch), with a multi-channel uploader that keeps one OAuth token per channel in SQLite and refuses to upload unless the token's channel ID matches. Shorts now also go out to Instagram.</p>
             <ul class="metrics">
               <li><b>1 JSON</b> = 1 video</li>
               <li><b>Daily</b> unattended run</li>
@@ -496,6 +511,7 @@
             <h3><span class="tag tag--web">PRODUCT &amp; WEB</span></h3>
             <div class="chips">
               <button class="chip" data-skill="nextjs">Next.js</button>
+              <button class="chip" data-skill="supabase">Supabase · Postgres RLS</button>
               <button class="chip" data-skill="react">React</button>
               <button class="chip" data-skill="typescript">TypeScript</button>
               <button class="chip" data-skill="tailwind">Tailwind CSS</button>
