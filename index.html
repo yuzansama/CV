@@ -368,7 +368,7 @@
           <article class="project project--wide panel reveal" data-cat="web" data-skills="nextjs react typescript tailwind supabase testing">
             <div class="project__top"><span class="pill pill--now">New</span><span class="project__year">Nov 2026</span></div>
             <h3>RuteSales <span class="at">· sales force automation for FMCG distributors</span></h3>
-            <p>A mobile-first web app for three roles. Salespeople follow today's route in a suggested visit order with road distances and a map, check in with a geo-tag, take a store photo and an order, and check out; they can also register a new store on site with GPS and a photo for admin review. Supervisors watch compliance, strike rate and sales by period with a daily trend and CSV export. Admins manage outlets, visit schedules, products, prices, promos and users. Order totals are recomputed on the server and row-level security guards every table. Each company gets its own Supabase project: session cookies are named per company, tokens are only accepted from the issuing Auth, and a script attacks the isolation with cross-company logins, token replay and swapped cookies. It installs as a PWA, and a field mode keeps visits going offline, then syncs and flags conflicts for review.</p>
+            <p>A mobile-first web app for three roles. Salespeople follow today's route in a suggested visit order with road distances and a map, check in with a geo-tag, take a store photo and an order, and check out; they can also register a new store on site with GPS and a photo for admin review. Supervisors watch compliance, strike rate and sales by period with a daily trend and CSV export. Admins manage outlets, visit schedules, products, prices, promos and users. Order totals are recomputed on the server and row-level security guards every table. Each company gets its own Supabase project: session cookies are named per company, tokens are only accepted from the issuing Auth, and a script attacks the isolation with cross-company logins, token replay and swapped cookies. It installs as a PWA (and as an Android app through a Trusted Web Activity), and a field mode keeps visits going offline, then syncs and flags conflicts for review. Hardened after a penetration test (security headers, login attempt limits, HttpOnly secure cookies) and tuned in a scalability review: the route page loads in one database call and RLS auth checks run once per query.</p>
             <ul class="metrics">
               <li><b>1 database</b> per company</li>
               <li><b>Offline</b> field mode + sync</li>
@@ -378,6 +378,19 @@
             <div class="project__links">
               <a href="https://github.com/yuzansama/loka-sfa" target="_blank" rel="noopener">Source ↗</a>
             </div>
+          </article>
+
+          <article class="project project--wide panel reveal" data-cat="web" data-skills="htmljs webrtc testing">
+            <div class="project__top"><span class="pill pill--now">New</span><span class="project__year">Dec 2026</span></div>
+            <h3>Bodycam Console <span class="at">· Loka Global Pacific</span></h3>
+            <p>A web console for body-worn cameras. Operators see a grid of live video and audio from every camera, talk to one device or all of them with push-to-talk, trigger photos and recordings remotely (uploaded in 5-second chunks, each file with its SHA-256), follow every camera on a live map, and handle SOS alerts. Push-to-talk messages are kept as audio and transcribed by a local whisper.cpp, and admins get an audit log. The wearer page runs on a phone and queues captures in IndexedDB, so lost signal or a reload never loses footage already taken. The server is Node.js with no dependencies; media is peer-to-peer WebRTC for a few cameras, or a LiveKit SFU for dozens, with one room per camera and token revocation within 10 seconds.</p>
+            <ul class="metrics">
+              <li><b>0</b> npm dependencies</li>
+              <li><b>Mesh → SFU</b> as cameras grow</li>
+              <li><b>SHA-256</b> per recording</li>
+            </ul>
+            <ul class="stack"><li>Node.js</li><li>WebRTC</li><li>LiveKit</li><li>whisper.cpp</li><li>Leaflet</li><li>IndexedDB</li></ul>
+            <p class="project__note">Private repo.</p>
           </article>
 
           <article class="project project--wide panel reveal" data-cat="ai" data-skills="claude htmljs testing">
@@ -512,6 +525,7 @@
             <div class="chips">
               <button class="chip" data-skill="nextjs">Next.js</button>
               <button class="chip" data-skill="supabase">Supabase · Postgres RLS</button>
+              <button class="chip" data-skill="webrtc">WebRTC · LiveKit</button>
               <button class="chip" data-skill="react">React</button>
               <button class="chip" data-skill="typescript">TypeScript</button>
               <button class="chip" data-skill="tailwind">Tailwind CSS</button>
